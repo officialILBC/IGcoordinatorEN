@@ -1,0 +1,1760 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IG Workforce & Immigration Group — вакансия Координатор / Региональный представитель. Международная иммиграция, релокация, бизнес-сопровождение.">
+  <meta property="og:title" content="IG Workforce & Immigration Group — Coordinator Position">
+  <meta property="og:description" content="Присоединяйтесь к международной команде. Высокий доход, гибкий график, глобальные возможности.">
+  <title>IG Workforce & Immigration Group — Coordinator Position</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* ===== DESIGN SYSTEM ===== */
+    :root {
+      --bg: #000000;
+      --text-gold: #FFD700;
+      --text-white: #FFFFFF;
+      --accent-green: #00FF88;
+      --accent-red: #FF4444;
+      --bg-green: rgba(0,255,136,0.08);
+      --bg-red: rgba(255,68,68,0.08);
+      --bg-gold: rgba(255,215,0,0.08);
+      --btn-yellow: #FFD700;
+      --btn-red: #FF4444;
+      --btn-green: #25D366;
+      --font-main: 'Inter', sans-serif;
+      --transition: all 0.3s ease;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    html { scroll-behavior: smooth; }
+    
+    body {
+      background: var(--bg);
+      color: var(--text-gold);
+      font-family: var(--font-main);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ===== TYPOGRAPHY ===== */
+    h1, h2, h3, h4 {
+      color: var(--text-white);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+    h2 { font-size: clamp(1.5rem, 4vw, 2.2rem); }
+    h3 { font-size: 1.3rem; }
+    p { margin-bottom: 1rem; color: var(--text-gold); }
+    strong { color: var(--text-white); }
+
+    /* ===== UTILITIES ===== */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .section {
+      padding: 60px 0;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .section.visible { opacity: 1; transform: translateY(0); }
+    .text-center { text-align: center; }
+    .mb-2 { margin-bottom: 2rem; }
+    .mb-4 { margin-bottom: 4rem; }
+
+    /* ===== HEADER ===== */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: var(--bg);
+      border-bottom: 1px solid var(--text-gold);
+      padding: 15px 0;
+    }
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* ===== LOGO SVG ===== */
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .logo-svg {
+      width: 50px;
+      height: 50px;
+    }
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+    .logo-ig {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--text-gold);
+      text-shadow: 0 0 10px rgba(255,215,0,0.7), 0 0 20px rgba(255,215,0,0.4);
+      letter-spacing: -1px;
+    }
+    .logo-sub {
+      font-size: 0.7rem;
+      color: var(--text-white);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* ===== LANGUAGE SWITCHER ===== */
+    .lang-switch {
+      display: flex;
+      gap: 4px;
+      background: rgba(255,255,255,0.1);
+      padding: 4px;
+      border-radius: 20px;
+    }
+    .lang-btn {
+      background: none;
+      border: none;
+      color: var(--text-gold);
+      padding: 6px 12px;
+      border-radius: 16px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.85rem;
+      transition: var(--transition);
+    }
+    .lang-btn.active {
+      background: var(--text-gold);
+      color: var(--bg);
+    }
+    .lang-btn:hover:not(.active) {
+      color: var(--text-white);
+    }
+
+    /* ===== NEON TICKER ===== */
+    .neon-ticker {
+      background: linear-gradient(90deg, transparent, rgba(0,255,136,0.1), transparent);
+      border-bottom: 1px solid var(--accent-green);
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 10px 0;
+    }
+    .neon-text {
+      display: inline-block;
+      padding-left: 100%;
+      animation: ticker 45s linear infinite;
+      color: var(--accent-green);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .neon-text:hover {
+      animation-play-state: paused;
+    }
+    @keyframes ticker {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      padding: 80px 0 60px;
+      text-align: center;
+      background: radial-gradient(ellipse at center, rgba(255,215,0,0.05) 0%, transparent 70%);
+    }
+    .hero-subtitle {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      color: var(--text-gold);
+    }
+    .hero-cta {
+      display: inline-block;
+      background: var(--btn-yellow);
+      color: var(--bg);
+      padding: 16px 40px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 2px solid var(--btn-yellow);
+      margin-top: 1rem;
+    }
+    .hero-cta:hover {
+      background: transparent;
+      color: var(--btn-yellow);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(255,215,0,0.3);
+    }
+    .hero-illustration {
+      max-width: 400px;
+      margin: 3rem auto;
+    }
+
+    /* ===== CONTENT BLOCKS ===== */
+    .block-green { background: var(--bg-green); border-left: 3px solid var(--accent-green); }
+    .block-red { background: var(--bg-red); border-left: 3px solid var(--accent-red); }
+    .block-gold { background: var(--bg-gold); border-left: 3px solid var(--text-gold); }
+    
+    .section-title {
+      position: relative;
+      padding-bottom: 15px;
+      margin-bottom: 2rem;
+    }
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 60px;
+      height: 3px;
+      background: var(--accent-green);
+    }
+
+    /* ===== LISTS & CARDS ===== */
+    .feature-list {
+      list-style: none;
+      display: grid;
+      gap: 15px;
+    }
+    .feature-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px;
+      background: rgba(255,255,255,0.03);
+      border-radius: 8px;
+      transition: var(--transition);
+    }
+    .feature-list li:hover {
+      background: rgba(255,255,255,0.08);
+      transform: translateX(5px);
+    }
+    .feature-icon {
+      font-size: 1.4rem;
+      min-width: 28px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 2rem;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--text-gold);
+      border-radius: 12px;
+      padding: 20px;
+      transition: var(--transition);
+    }
+    .card:hover {
+      border-color: var(--accent-green);
+      box-shadow: 0 0 20px rgba(0,255,136,0.2);
+      transform: translateY(-5px);
+    }
+    .card-flag {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    /* ===== REWARDS SECTION ===== */
+    .reward-highlight {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--accent-green);
+      text-shadow: 0 0 15px rgba(0,255,136,0.5);
+      margin: 1rem 0;
+    }
+    .reward-disclaimer {
+      color: var(--accent-red);
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-top: 1rem;
+    }
+
+    /* ===== FORM STYLES ===== */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin-bottom: 2rem;
+    }
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+    .form-group.full-width { grid-column: 1 / -1; }
+    
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: var(--text-white);
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 14px;
+      background: #000;
+      border: 2px solid var(--text-gold);
+      border-radius: 8px;
+      color: var(--text-white);
+      font-family: var(--font-main);
+      font-size: 1rem;
+      transition: var(--transition);
+    }
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: var(--accent-green);
+      box-shadow: 0 0 15px rgba(0,255,136,0.3);
+    }
+    input::placeholder, textarea::placeholder {
+      color: var(--text-gold);
+      opacity: 0.7;
+    }
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    /* ===== CHECKBOXES & RADIO ===== */
+    .checkbox-group, .radio-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .checkbox-item, .radio-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.05);
+      padding: 10px 16px;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: var(--transition);
+      border: 1px solid transparent;
+    }
+    .checkbox-item:hover, .radio-item:hover {
+      border-color: var(--text-gold);
+      background: rgba(255,255,255,0.1);
+    }
+    .checkbox-item input, .radio-item input {
+      width: auto;
+      accent-color: var(--text-gold);
+      cursor: pointer;
+    }
+    .checkbox-item input[type="checkbox"]:checked + span,
+    .radio-item input[type="radio"]:checked + span {
+      color: var(--accent-green);
+      font-weight: 600;
+    }
+
+    /* ===== BUTTONS ===== */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+    .btn {
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1rem;
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+    .btn-yellow {
+      background: var(--btn-yellow);
+      color: var(--bg);
+    }
+    .btn-yellow:hover {
+      box-shadow: 0 0 25px rgba(255,215,0,0.5);
+      transform: translateY(-2px);
+    }
+    .btn-red {
+      background: var(--btn-red);
+      color: var(--text-white);
+    }
+    .btn-red:hover {
+      box-shadow: 0 0 25px rgba(255,68,68,0.5);
+      transform: translateY(-2px);
+    }
+    .btn-green {
+      background: var(--btn-green);
+      color: var(--text-white);
+    }
+    .btn-green:hover {
+      box-shadow: 0 0 25px rgba(37,211,102,0.5);
+      transform: translateY(-2px);
+    }
+
+    /* ===== VIDEO SECTION ===== */
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border: 3px solid var(--text-gold);
+      border-radius: 16px;
+      margin: 2rem 0;
+      background: #111;
+    }
+    .video-wrapper video,
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* ===== TIMELINE ===== */
+    .timeline {
+      position: relative;
+      padding-left: 30px;
+      margin: 2rem 0;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 8px;
+      top: 10px;
+      bottom: 10px;
+      width: 2px;
+      background: var(--text-gold);
+    }
+    .timeline-item {
+      position: relative;
+      padding: 15px 0 15px 30px;
+    }
+    .timeline-item::before {
+      content: attr(data-step);
+      position: absolute;
+      left: -22px;
+      top: 15px;
+      width: 28px;
+      height: 28px;
+      background: var(--text-gold);
+      color: var(--bg);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.9rem;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: rgba(255,255,255,0.03);
+      border-top: 1px solid var(--text-gold);
+      padding: 40px 0 20px;
+      margin-top: 4rem;
+    }
+    .footer-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      text-align: center;
+    }
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .copyright {
+      color: var(--text-gold);
+      opacity: 0.8;
+      font-size: 0.9rem;
+    }
+
+    /* ===== TOAST NOTIFICATION ===== */
+    .toast {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: var(--bg-green);
+      border: 2px solid var(--accent-green);
+      color: var(--text-white);
+      padding: 16px 24px;
+      border-radius: 12px;
+      font-weight: 600;
+      z-index: 2000;
+      transform: translateX(200%);
+      transition: transform 0.3s ease;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    }
+    .toast.show {
+      transform: translateX(0);
+    }
+
+    /* ===== PRINT STYLES ===== */
+    @media print {
+      body {
+        background: white !important;
+        color: black !important;
+      }
+      .no-print, header, footer, .neon-ticker, .btn-row, .lang-switch {
+        display: none !important;
+      }
+      .section {
+        opacity: 1 !important;
+        transform: none !important;
+        padding: 20px 0;
+      }
+      input, textarea {
+        border: 1px solid #000 !important;
+        background: white !important;
+        color: black !important;
+      }
+      a { color: #000; text-decoration: none; }
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .header-inner { flex-direction: column; gap: 15px; }
+      .hero { padding: 50px 0 40px; }
+      .section { padding: 40px 0; }
+      .btn-row { flex-direction: column; }
+      .btn { width: 100%; justify-content: center; }
+      .form-grid { grid-template-columns: 1fr; }
+      .neon-text { font-size: 0.8rem; }
+    }
+
+    /* ===== SVG ILLUSTRATIONS ===== */
+    .svg-illustration {
+      width: 100%;
+      max-width: 350px;
+      margin: 0 auto;
+      display: block;
+    }
+    .svg-globe path, .svg-globe circle {
+      stroke: var(--text-gold);
+      stroke-width: 1.5;
+      fill: none;
+    }
+    .svg-globe .connection {
+      stroke: var(--accent-green);
+      stroke-dasharray: 4;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.6; }
+      50% { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+              <feMerge>
+                <feMergeNode in="coloredBlur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <circle cx="50" cy="50" r="45" stroke="#FFD700" stroke-width="2" fill="none" filter="url(#glow)"/>
+          <path d="M30 35 L35 65 L40 35 M55 35 L60 65 L65 35 M32 50 L38 50 M57 50 L63 50" 
+                stroke="#FFD700" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <circle cx="50" cy="50" r="8" fill="none" stroke="#00FF88" stroke-width="2"/>
+          <path d="M45 45 Q50 40 55 45 M45 55 Q50 60 55 55" stroke="#00FF88" stroke-width="1.5" fill="none"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-ig">IG</span>
+          <span class="logo-sub" data-i18n="logo_sub">Workforce & Immigration Group</span>
+        </div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ua">UA</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== NEON TICKER ===== -->
+  <div class="neon-ticker">
+    <div class="neon-text" data-i18n="ticker_text">
+      ⚖ COMPREHENSIVE SERVICES FOR THIRD-COUNTRY NATIONALS — European Union • United States • Canada | Immigration: Schengen & National Visas (C/D), EU Blue Card, work & study residence permits, family reunification, permanent residence and citizenship pathways, asylum and humanitarian options | USA: B1/B2, F/J/H/L/O/E/K, AOS, EB-1–EB-5, DV, Green Card, naturalization, TPS, parole, U/T | Canada: visitor, study & work permits (LMIA / exempt), Express Entry, PNP, Start-Up Visa, Atlantic Program, PR and citizenship | Corporate & Finance: company setup (LLC/GmbH/Inc.), licensing, tax planning, AML/KYC, banking support, investments, asset protection | Professional licensing roadmaps, translations & legalization | Intensive language programs (12–20 weeks) | Ask your case-specific questions in Live Chat.
+    </div>
+  </div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero section visible">
+    <div class="container">
+      <h1 data-i18n="hero_title">КООРДИНАТОР / РЕГИОНАЛЬНЫЙ ПРЕДСТАВИТЕЛЬ</h1>
+      <p class="hero-subtitle" data-i18n="hero_subtitle">IG Workforce & Immigration Group приглашает к сотрудничеству</p>
+      
+      <svg class="hero-illustration svg-illustration svg-globe" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="200" cy="200" r="150" stroke="#FFD700" stroke-width="2" fill="none"/>
+        <ellipse cx="200" cy="200" rx="150" ry="60" stroke="#FFD700" stroke-width="1" fill="none" opacity="0.6"/>
+        <ellipse cx="200" cy="200" rx="60" ry="150" stroke="#FFD700" stroke-width="1" fill="none" opacity="0.6"/>
+        <path d="M100 200 Q200 100 300 200 T100 200" stroke="#00FF88" stroke-width="1.5" fill="none" class="connection"/>
+        <path d="M150 120 Q200 180 250 120" stroke="#00FF88" stroke-width="1.5" fill="none" class="connection"/>
+        <path d="M150 280 Q200 220 250 280" stroke="#00FF88" stroke-width="1.5" fill="none" class="connection"/>
+        <circle cx="120" cy="150" r="8" fill="#FFD700"/>
+        <circle cx="280" cy="150" r="8" fill="#FFD700"/>
+        <circle cx="200" cy="250" r="8" fill="#00FF88"/>
+        <rect x="185" y="80" width="30" height="40" fill="none" stroke="#FFD700" stroke-width="2"/>
+        <circle cx="200" cy="70" r="10" fill="none" stroke="#FFD700" stroke-width="2"/>
+        <rect x="90" y="190" width="25" height="35" fill="none" stroke="#FFD700" stroke-width="2"/>
+        <circle cx="102" cy="180" r="8" fill="none" stroke="#FFD700" stroke-width="2"/>
+        <rect x="285" y="190" width="25" height="35" fill="none" stroke="#FFD700" stroke-width="2"/>
+        <circle cx="297" cy="180" r="8" fill="none" stroke="#FFD700" stroke-width="2"/>
+      </svg>
+      
+      <a href="#application-form" class="hero-cta" data-i18n="hero_cta">Заполнить анкету</a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT COMPANY ===== -->
+  <section class="section block-green">
+    <div class="container">
+      <h2 class="section-title" data-i18n="about_title">О КОМПАНИИ И НАПРАВЛЕНИЯХ РАБОТЫ</h2>
+      <p data-i18n="about_desc">IG Workforce & Immigration Group — международная компания, предоставляющая комплексные решения в сфере иммиграции, релокации и бизнес-сопровождения. Мы работаем с клиентами из более чем 50 стран.</p>
+      
+      <ul class="feature-list">
+        <li><span class="feature-icon">🏢</span><span data-i18n="about_item1">Бизнес-иммиграция и регистрация компаний в США, Великобритании, Канаде, ЕС</span></li>
+        <li><span class="feature-icon">✈️</span><span data-i18n="about_item2">Релокация специалистов и их семей</span></li>
+        <li><span class="feature-icon">👥</span><span data-i18n="about_item3">Workforce & Recruitment — подбор международного персонала</span></li>
+        <li><span class="feature-icon">💼</span><span data-i18n="about_item4">Сопровождение предпринимателей и инвесторов</span></li>
+        <li><span class="feature-icon">🌍</span><span data-i18n="about_item5">Международное бизнес-сопровождение и консалтинг</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== RESPONSIBILITIES ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="duties_title">ЧТО НУЖНО ДЕЛАТЬ</h2>
+      
+      <svg class="svg-illustration" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+        <rect x="80" y="100" width="60" height="120" rx="10" fill="none" stroke="#FFD700" stroke-width="2"/>
+        <circle cx="110" cy="70" r="25" fill="none" stroke="#FFD700" stroke-width="2"/>
+        <rect x="260" y="100" width="60" height="120" rx="10" fill="none" stroke="#FFD700" stroke-width="2"/>
+        <circle cx="290" cy="70" r="25" fill="none" stroke="#FFD700" stroke-width="2"/>
+        <path d="M140 160 L260 160" stroke="#00FF88" stroke-width="3" stroke-dasharray="5"/>
+        <circle cx="170" cy="160" r="8" fill="#00FF88"/>
+        <circle cx="230" cy="160" r="8" fill="#00FF88"/>
+        <rect x="150" y="140" width="100" height="40" rx="5" fill="none" stroke="#FFD700" stroke-width="2"/>
+        <text x="200" y="165" text-anchor="middle" fill="#FFD700" font-size="12" font-family="Inter">PARTNERSHIP</text>
+      </svg>
+      
+      <ul class="feature-list">
+        <li><span class="feature-icon">📞</span><span data-i18n="duty1">Поиск и привлечение потенциальных клиентов</span></li>
+        <li><span class="feature-icon">💬</span><span data-i18n="duty2">Первичные консультации и квалификация запросов</span></li>
+        <li><span class="feature-icon">🤝</span><span data-i18n="duty3">Организация встреч с экспертами компании</span></li>
+        <li><span class="feature-icon">📊</span><span data-i18n="duty4">Ведение клиентской базы в CRM-системе</span></li>
+        <li><span class="feature-icon">🌐</span><span data-i18n="duty5">Развитие сети контактов в вашем регионе</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== TARGET CLIENTS ===== -->
+  <section class="section block-gold">
+    <div class="container">
+      <h2 class="section-title" data-i18n="clients_title">КАКИЕ КЛИЕНТЫ НАС ИНТЕРЕСУЮТ</h2>
+      <div class="cards-grid">
+        <div class="card text-center">
+          <div style="font-size:2rem;margin-bottom:10px">👨‍💼</div>
+          <strong data-i18n="client1">Предприниматели</strong>
+        </div>
+        <div class="card text-center">
+          <div style="font-size:2rem;margin-bottom:10px">🏭</div>
+          <strong data-i18n="client2">Владельцы бизнеса</strong>
+        </div>
+        <div class="card text-center">
+          <div style="font-size:2rem;margin-bottom:10px">💰</div>
+          <strong data-i18n="client3">Инвесторы</strong>
+        </div>
+        <div class="card text-center">
+          <div style="font-size:2rem;margin-bottom:10px">💻</div>
+          <strong data-i18n="client4">IT / E-commerce специалисты</strong>
+        </div>
+        <div class="card text-center">
+          <div style="font-size:2rem;margin-bottom:10px">🚚</div>
+          <strong data-i18n="client5">Логистика / Export-Import</strong>
+        </div>
+        <div class="card text-center">
+          <div style="font-size:2rem;margin-bottom:10px">🔄</div>
+          <strong data-i18n="client6">Recruitment компании</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORK FORMAT ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="format_title">ФОРМАТ РАБОТЫ</h2>
+      <ul class="feature-list">
+        <li><span class="feature-icon">🏠</span><span data-i18n="format1">Полностью удалённо — из любой точки мира</span></li>
+        <li><span class="feature-icon">⏰</span><span data-i18n="format2">Свободный график — вы управляете своим временем</span></li>
+        <li><span class="feature-icon">🤝</span><span data-i18n="format3">Партнёрская модель — доход зависит от результатов</span></li>
+        <li><span class="feature-icon">🎓</span><span data-i18n="format4">Полное обучение и поддержка экспертов</span></li>
+        <li><span class="feature-icon">📱</span><span data-i18n="format5">Все инструменты: CRM, материалы, скрипты</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== REWARDS ===== -->
+  <section class="section block-red">
+    <div class="container">
+      <h2 class="section-title" data-i18n="rewards_title">ВОЗНАГРАЖДЕНИЕ</h2>
+      
+      <svg class="svg-illustration" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+        <rect x="50" y="200" width="40" height="30" fill="none" stroke="#FFD700" stroke-width="2"/>
+        <rect x="110" y="170" width="40" height="60" fill="none" stroke="#FFD700" stroke-width="2"/>
+        <rect x="170" y="130" width="40" height="100" fill="none" stroke="#FFD700" stroke-width="2"/>
+        <rect x="230" y="90" width="40" height="140" fill="none" stroke="#FFD700" stroke-width="2"/>
+        <rect x="290" y="50" width="40" height="180" fill="none" stroke="#00FF88" stroke-width="3"/>
+        <path d="M40 210 L340 40" stroke="#00FF88" stroke-width="2" stroke-dasharray="5"/>
+        <circle cx="310" cy="35" r="15" fill="#FFD700"/>
+        <text x="310" y="42" text-anchor="middle" fill="#000" font-weight="bold" font-size="14">$</text>
+      </svg>
+      
+      <div class="text-center">
+        <p data-i18n="reward_commission">Комиссия с успешных кейсов:</p>
+        <div class="reward-highlight">$500–1,500 / $2,000–5,000 / $5,000–15,000+</div>
+        <p data-i18n="reward_monthly">Потенциальный ежемесячный доход:</p>
+        <div class="reward-highlight">$3,000–7,000 / $10,000–25,000+</div>
+        <p class="reward-disclaimer" data-i18n="reward_disclaimer">* Доход не гарантирован и зависит от вашей активности, квалификации и результатов работы.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INTERNATIONAL OPPORTUNITIES ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="international_title">МЕЖДУНАРОДНЫЕ ВОЗМОЖНОСТИ</h2>
+      
+      <svg class="svg-illustration" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 125 Q100 80 200 80 T350 125 Q300 170 200 170 T50 125" fill="none" stroke="#FFD700" stroke-width="2"/>
+        <circle cx="100" cy="100" r="12" fill="#00FF88"/>
+        <circle cx="200" cy="90" r="12" fill="#00FF88"/>
+        <circle cx="300" cy="105" r="12" fill="#00FF88"/>
+        <text x="100" y="145" text-anchor="middle" fill="#FFD700" font-size="10">🇺🇸 USA</text>
+        <text x="200" y="135" text-anchor="middle" fill="#FFD700" font-size="10">🇬🇧 UK</text>
+        <text x="300" y="150" text-anchor="middle" fill="#FFD700" font-size="10">🇪🇺 EU</text>
+        <text x="150" y="200" text-anchor="middle" fill="#FFD700" font-size="10">🇨🇦 Canada</text>
+        <path d="M100 112 L200 102 L300 117" stroke="#00FF88" stroke-width="1" stroke-dasharray="3"/>
+      </svg>
+      
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-flag">🇺🇸</div>
+          <strong data-i18n="country_usa">США</strong>
+          <p data-i18n="country_usa_desc">Визы B1/B2, H/L/O, EB-1–EB-5, Green Card, натурализация</p>
+        </div>
+        <div class="card">
+          <div class="card-flag">🇨🇦</div>
+          <strong data-i18n="country_canada">Канада</strong>
+          <p data-i18n="country_canada_desc">Express Entry, PNP, Start-Up Visa, work permits, PR</p>
+        </div>
+        <div class="card">
+          <div class="card-flag">🇬🇧</div>
+          <strong data-i18n="country_uk">Великобритания</strong>
+          <p data-i18n="country_uk_desc">Skilled Worker, Innovator, Global Talent, ancestry visas</p>
+        </div>
+        <div class="card">
+          <div class="card-flag">🇪🇺</div>
+          <strong data-i18n="country_eu">Страны ЕС</strong>
+          <p data-i18n="country_eu_desc">Schengen, EU Blue Card, национальные визы, ВНЖ/ПМЖ</p>
+        </div>
+      </div>
+      
+      <div class="block-gold" style="padding:20px;border-radius:12px;margin-top:2rem">
+        <strong style="color:var(--text-white);display:flex;align-items:center;gap:10px">
+          <span>👨‍👩‍👧‍👦</span>
+          <span data-i18n="family_title">Для членов семьи</span>
+        </strong>
+        <p style="margin-top:10px" data-i18n="family_desc">Мы также помогаем с релокацией и документами для супругов и детей наших клиентов.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BENEFITS ===== -->
+  <section class="section block-green">
+    <div class="container">
+      <h2 class="section-title" data-i18n="benefits_title">ДОПОЛНИТЕЛЬНЫЕ ЛЬГОТЫ И ПОДДЕРЖКА</h2>
+      <ul class="feature-list">
+        <li><span class="feature-icon">🎓</span><span data-i18n="benefit1">Бесплатное обучение продуктам и процедурам</span></li>
+        <li><span class="feature-icon">📚</span><span data-i18n="benefit2">Доступ к базе знаний и шаблонам документов</span></li>
+        <li><span class="feature-icon">👥</span><span data-i18n="benefit3">Персональный ментор из команды экспертов</span></li>
+        <li><span class="feature-icon">🌐</span><span data-i18n="benefit4">Участие в международных вебинарах и конференциях</span></li>
+        <li><span class="feature-icon">🎁</span><span data-i18n="benefit5">Бонусы за рефералов и долгосрочное сотрудничество</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== COMPANY PROVIDES ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="provides_title">ЧТО ПРЕДОСТАВЛЯЕТ КОМПАНИЯ</h2>
+      <div class="cards-grid">
+        <div class="card text-center">
+          <div style="font-size:2rem;margin-bottom:10px">🔧</div>
+          <strong data-i18n="provide1">CRM и инструменты</strong>
+        </div>
+        <div class="card text-center">
+          <div style="font-size:2rem;margin-bottom:10px">📄</div>
+          <strong data-i18n="provide2">Маркетинговые материалы</strong>
+        </div>
+        <div class="card text-center">
+          <div style="font-size:2rem;margin-bottom:10px">⚖️</div>
+          <strong data-i18n="provide3">Юридическая поддержка</strong>
+        </div>
+        <div class="card text-center">
+          <div style="font-size:2rem;margin-bottom:10px">💬</div>
+          <strong data-i18n="provide4">24/7 поддержка команды</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REQUIREMENTS ===== -->
+  <section class="section block-gold">
+    <div class="container">
+      <h2 class="section-title" data-i18n="requirements_title">ТРЕБОВАНИЯ</h2>
+      <ul class="feature-list">
+        <li><span class="feature-icon">✅</span><span data-i18n="req1">Опыт в продажах, рекрутинге или консалтинге (желательно)</span></li>
+        <li><span class="feature-icon">✅</span><span data-i18n="req2">Наличие деловых контактов — преимущество</span></li>
+        <li><span class="feature-icon">✅</span><span data-i18n="req3">Английский язык — базовый уровень и выше</span></li>
+        <li><span class="feature-icon">✅</span><span data-i18n="req4">Готовность учиться и развиваться в международной среде</span></li>
+        <li><span class="feature-icon">✅</span><span data-i18n="req5">Ответственность, коммуникабельность, нацеленность на результат</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== IMPORTANT DISCLAIMER ===== -->
+  <section class="section block-red">
+    <div class="container">
+      <h2 class="section-title" style="border-color:var(--accent-red)" data-i18n="important_title">⚠️ ВАЖНО</h2>
+      <p data-i18n="important_text">Данная вакансия не является официальным трудоустройством в штат компании. Это партнёрское сотрудничество на основе агентского договора. Вы действуете как независимый представитель. Все финансовые обязательства и комиссии регулируются отдельным соглашением. Перед началом работы мы проводим полное обучение и предоставляем все необходимые материалы.</p>
+    </div>
+  </section>
+
+  <!-- ===== VIDEO GUIDE ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title text-center" data-i18n="video_title">🎬 Видеогайд / Video Guide</h2>
+      <div class="video-wrapper">
+        <video controls poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='225' viewBox='0 0 400 225'%3E%3Crect width='400' height='225' fill='%23111'/%3E%3Ccircle cx='200' cy='112' r='40' fill='none' stroke='%23FFD700' stroke-width='3'/%3E%3Cpolygon points='190,95 190,130 220,112' fill='%23FFD700'/%3E%3C/svg%3E">
+          <source src="https://files.catbox.moe/4be4e0.mp4" type="video/mp4">
+          <span data-i18n="video_fallback">Ваш браузер не поддерживает видео. <a href="https://files.catbox.moe/4be4e0.mp4" target="_blank" style="color:var(--accent-green)">Смотреть онлайн</a></span>
+        </video>
+      </div>
+      <p class="text-center">
+        <a href="https://files.catbox.moe/4be4e0.mp4" target="_blank" style="color:var(--accent-green);font-weight:600;text-decoration:none" data-i18n="video_link">
+          🔗 Открыть в новом окне (SendVid)
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== HOW TO START ===== -->
+  <section class="section block-green">
+    <div class="container">
+      <h2 class="section-title" data-i18n="start_title">КАК НАЧАТЬ</h2>
+      <div class="timeline">
+        <div class="timeline-item" data-step="1">
+          <strong data-i18n="step1_title">Заполните анкету ниже</strong>
+          <p data-i18n="step1_desc">Укажите ваши контакты, опыт и интересы</p>
+        </div>
+        <div class="timeline-item" data-step="2">
+          <strong data-i18n="step2_title">Получите ответ в течение 24 часов</strong>
+          <p data-i18n="step2_desc">Наш менеджер свяжется с вами в WhatsApp</p>
+        </div>
+        <div class="timeline-item" data-step="3">
+          <strong data-i18n="step3_title">Пройдите короткое ознакомительное интервью</strong>
+          <p data-i18n="step3_desc">Обсудим детали сотрудничества и ответим на вопросы</p>
+        </div>
+        <div class="timeline-item" data-step="4">
+          <strong data-i18n="step4_title">Начните обучение и получите доступ к материалам</strong>
+          <p data-i18n="step4_desc">Стартуйте с первым клиентом при поддержке наставника</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTS ===== -->
+  <section class="section">
+    <div class="container text-center">
+      <h2 class="section-title" data-i18n="contacts_title">КОНТАКТЫ</h2>
+      <p data-i18n="contacts_desc">Напишите нам напрямую в WhatsApp:</p>
+      <div style="display:flex;flex-wrap:wrap;gap:15px;justify-content:center;margin:2rem 0">
+        <a href="https://wa.me/447886562604" target="_blank" class="btn btn-green">
+          <span>🇬🇧</span> UK: +44 7886 562604
+        </a>
+        <a href="https://wa.me/15199051067" target="_blank" class="btn btn-green">
+          <span>🇨🇦</span> CA: +1 (519) 905-1067
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== APPLICATION FORM ===== -->
+  <section class="section" id="application-form">
+    <div class="container">
+      <h2 class="section-title text-center" data-i18n="form_title">АНКЕТА КАНДИДАТА</h2>
+      
+      <form id="candidate-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="fullname" data-i18n="field_fullname">ФИО *</label>
+            <input type="text" id="fullname" name="fullname" required placeholder="Иван Иванов">
+          </div>
+          <div class="form-group">
+            <label for="country" data-i18n="field_country">Страна проживания *</label>
+            <input type="text" id="country" name="country" required placeholder="Украина">
+          </div>
+          <div class="form-group">
+            <label for="city" data-i18n="field_city">Город *</label>
+            <input type="text" id="city" name="city" required placeholder="Киев">
+          </div>
+          <div class="form-group">
+            <label for="age" data-i18n="field_age">Возраст *</label>
+            <input type="number" id="age" name="age" min="18" max="99" required placeholder="28">
+          </div>
+          <div class="form-group">
+            <label for="phone" data-i18n="field_phone">Контактный телефон / WhatsApp *</label>
+            <input type="tel" id="phone" name="phone" required placeholder="+380 XX XXX XX XX">
+          </div>
+          <div class="form-group">
+            <label for="email" data-i18n="field_email">E-mail *</label>
+            <input type="email" id="email" name="email" required placeholder="name@example.com">
+          </div>
+          
+          <div class="form-group full-width">
+            <label for="current_activity" data-i18n="field_activity">Чем вы занимаетесь сейчас? *</label>
+            <textarea id="current_activity" name="current_activity" required placeholder="Опишите вашу текущую деятельность..."></textarea>
+          </div>
+          
+          <div class="form-group full-width">
+            <label for="business_contacts" data-i18n="field_business">Если есть деловые контакты — кратко опишите</label>
+            <textarea id="business_contacts" name="business_contacts" placeholder="Например: владельцы малого бизнеса в сфере логистики..."></textarea>
+          </div>
+          
+          <div class="form-group">
+            <label for="contact_countries" data-i18n="field_countries">В каких странах есть деловые контакты?</label>
+            <input type="text" id="contact_countries" name="contact_countries" placeholder="США, Польша, ОАЭ">
+          </div>
+          <div class="form-group">
+            <label for="why_international" data-i18n="field_why">Почему интересно международное направление?</label>
+            <input type="text" id="why_international" name="why_international" placeholder="Ваш мотив...">
+          </div>
+          
+          <div class="form-group full-width">
+            <label for="additional_info" data-i18n="field_additional">Дополнительная информация</label>
+            <textarea id="additional_info" name="additional_info" placeholder="Всё, что считаете важным..."></textarea>
+          </div>
+        </div>
+        
+        <!-- Experience checkboxes -->
+        <div class="form-group">
+          <label data-i18n="label_experience">Опыт работы (отметьте подходящее)</label>
+          <div class="checkbox-group">
+            <label class="checkbox-item"><input type="checkbox" name="experience" value="sales"> <span data-i18n="exp_sales">Продажи</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="experience" value="recruitment"> <span data-i18n="exp_recruitment">Recruitment/Workforce</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="experience" value="immigration"> <span data-i18n="exp_immigration">Иммиграция/Relocation</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="experience" value="realestate"> <span data-i18n="exp_realestate">Недвижимость</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="experience" value="intl_business"> <span data-i18n="exp_intl">Международный бизнес</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="experience" value="consulting"> <span data-i18n="exp_consulting">Консалтинг</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="experience" value="b2b"> <span data-i18n="exp_b2b">B2B переговоры</span></label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="experience" value="other"> 
+              <span data-i18n="exp_other">Другое</span>
+              <input type="text" id="experience_other" name="experience_other" placeholder="Укажите..." style="width:auto;margin-left:10px;padding:6px 12px;font-size:0.9rem">
+            </label>
+          </div>
+        </div>
+        
+        <!-- Client categories -->
+        <div class="form-group">
+          <label data-i18n="label_clients">Категории клиентов, с которыми вы работали</label>
+          <div class="checkbox-group">
+            <label class="checkbox-item"><input type="checkbox" name="client_type" value="entrepreneurs"> <span data-i18n="client_entrepreneurs">Предприниматели</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="client_type" value="business_owners"> <span data-i18n="client_owners">Владельцы бизнеса</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="client_type" value="investors"> <span data-i18n="client_investors">Инвесторы</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="client_type" value="it_ecom"> <span data-i18n="client_it">IT/E-commerce</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="client_type" value="recruitment"> <span data-i18n="client_recruitment">Recruitment компании</span></label>
+            <label class="checkbox-item"><input type="checkbox" name="client_type" value="logistics"> <span data-i18n="client_logistics">Логистика/Export-Import</span></label>
+            <label class="checkbox-item">
+              <input type="checkbox" name="client_type" value="other"> 
+              <span data-i18n="client_other">Другое</span>
+              <input type="text" id="client_other" name="client_other" placeholder="Укажите..." style="width:auto;margin-left:10px;padding:6px 12px;font-size:0.9rem">
+            </label>
+          </div>
+        </div>
+        
+        <!-- Radio groups -->
+        <div class="form-grid">
+          <div class="form-group">
+            <label data-i18n="radio_contacts">Есть ли у вас активные деловые контакты?</label>
+            <div class="radio-group">
+              <label class="radio-item"><input type="radio" name="has_contacts" value="yes" required> <span data-i18n="yes">Да</span></label>
+              <label class="radio-item"><input type="radio" name="has_contacts" value="no"> <span data-i18n="no">Нет</span></label>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label data-i18n="radio_remote">Опыт удалённой работы?</label>
+            <div class="radio-group">
+              <label class="radio-item"><input type="radio" name="remote_experience" value="yes" required> <span data-i18n="yes">Да</span></label>
+              <label class="radio-item"><input type="radio" name="remote_experience" value="no"> <span data-i18n="no">Нет</span></label>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label data-i18n="radio_english">Уровень английского</label>
+            <div class="radio-group">
+              <label class="radio-item"><input type="radio" name="english_level" value="basic" required> <span data-i18n="eng_basic">Базовый</span></label>
+              <label class="radio-item"><input type="radio" name="english_level" value="intermediate"> <span data-i18n="eng_inter">Средний</span></label>
+              <label class="radio-item"><input type="radio" name="english_level" value="conversational"> <span data-i18n="eng_conv">Разговорный</span></label>
+              <label class="radio-item"><input type="radio" name="english_level" value="fluent"> <span data-i18n="eng_fluent">Свободный</span></label>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label data-i18n="radio_time">Сколько времени готовы уделять в неделю?</label>
+            <div class="radio-group">
+              <label class="radio-item"><input type="radio" name="time_commitment" value="up_to_10" required> <span data-i18n="time_10">До 10 ч</span></label>
+              <label class="radio-item"><input type="radio" name="time_commitment" value="10_20"> <span data-i18n="time_20">10–20 ч</span></label>
+              <label class="radio-item"><input type="radio" name="time_commitment" value="20_40"> <span data-i18n="time_40">20–40 ч</span></label>
+              <label class="radio-item"><input type="radio" name="time_commitment" value="full"> <span data-i18n="time_full">Полная занятость</span></label>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label data-i18n="radio_relocation">Интерес к relocation программам для себя?</label>
+            <div class="radio-group">
+              <label class="radio-item"><input type="radio" name="relocation_interest" value="yes" required> <span data-i18n="yes">Да</span></label>
+              <label class="radio-item"><input type="radio" name="relocation_interest" value="no"> <span data-i18n="no">Нет</span></label>
+              <label class="radio-item"><input type="radio" name="relocation_interest" value="maybe"> <span data-i18n="maybe">Возможно в будущем</span></label>
+            </div>
+          </div>
+        </div>
+      </form>
+      
+      <!-- Form buttons -->
+      <div class="btn-row no-print">
+        <button type="button" class="btn btn-yellow" id="btn-save">
+          💾 <span data-i18n="btn_save">Сохранить</span>
+        </button>
+        <button type="button" class="btn btn-yellow" id="btn-print">
+          🖨 <span data-i18n="btn_print">Печать в PDF</span>
+        </button>
+        <button type="button" class="btn btn-red" id="btn-clear">
+          🗑 <span data-i18n="btn_clear">Очистить</span>
+        </button>
+        <button type="button" class="btn btn-green" id="btn-whatsapp">
+          📲 <span data-i18n="btn_whatsapp">Отправить на WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-logo">
+        <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="45" stroke="#FFD700" stroke-width="2" fill="none"/>
+          <path d="M30 35 L35 65 L40 35 M55 35 L60 65 L65 35" stroke="#FFD700" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <circle cx="50" cy="50" r="8" fill="none" stroke="#00FF88" stroke-width="2"/>
+        </svg>
+        <span class="logo-ig">IG</span>
+      </div>
+      <p class="copyright" data-i18n="copyright">© 2026 IG Workforce & Immigration Group. All rights reserved.</p>
+      <div style="display:flex;gap:15px;flex-wrap:wrap;justify-content:center">
+        <a href="https://wa.me/447886562604" target="_blank" class="btn btn-green" style="padding:10px 20px;font-size:0.9rem">
+          🇬🇧 WhatsApp UK
+        </a>
+        <a href="https://wa.me/15199051067" target="_blank" class="btn btn-green" style="padding:10px 20px;font-size:0.9rem">
+          🇨🇦 WhatsApp CA
+        </a>
+      </div>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ua">UA</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== TOAST NOTIFICATION ===== -->
+  <div class="toast" id="toast">✓ <span data-i18n="toast_saved">Данные сохранены</span></div>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    // ===== TRANSLATIONS =====
+    const translations = {
+      ru: {
+        logo_sub: "Workforce & Immigration Group",
+        ticker_text: "⚖ КОМПЛЕКСНЫЕ УСЛУГИ ДЛЯ ГРАЖДАН ТРЕТЬИХ СТРАН — Евросоюз • США • Канада | Иммиграция: Шенген и национальные визы (C/D), EU Blue Card, рабочие и учебные ВНЖ, воссоединение семьи, ПМЖ и гражданство, убежище и гуманитарные программы | США: B1/B2, F/J/H/L/O/E/K, AOS, EB-1–EB-5, DV, Green Card, натурализация, TPS, parole, U/T | Канада: гостевые, учебные и рабочие визы (LMIA / exempt), Express Entry, PNP, Start-Up Visa, Atlantic Program, PR и гражданство | Корпоративные услуги: регистрация компаний (LLC/GmbH/Inc.), лицензирование, налоговое планирование, AML/KYC, банковское сопровождение, инвестиции, защита активов | Профессиональная лицензия, переводы и легализация | Интенсивные языковые программы (12–20 недель) | Задавайте вопросы по вашему кейсу в чате.",
+        hero_title: "КООРДИНАТОР / РЕГИОНАЛЬНЫЙ ПРЕДСТАВИТЕЛЬ",
+        hero_subtitle: "IG Workforce & Immigration Group приглашает к сотрудничеству",
+        hero_cta: "Заполнить анкету",
+        about_title: "О КОМПАНИИ И НАПРАВЛЕНИЯХ РАБОТЫ",
+        about_desc: "IG Workforce & Immigration Group — международная компания, предоставляющая комплексные решения в сфере иммиграции, релокации и бизнес-сопровождения. Мы работаем с клиентами из более чем 50 стран.",
+        about_item1: "Бизнес-иммиграция и регистрация компаний в США, Великобритании, Канаде, ЕС",
+        about_item2: "Релокация специалистов и их семей",
+        about_item3: "Workforce & Recruitment — подбор международного персонала",
+        about_item4: "Сопровождение предпринимателей и инвесторов",
+        about_item5: "Международное бизнес-сопровождение и консалтинг",
+        duties_title: "ЧТО НУЖНО ДЕЛАТЬ",
+        duty1: "Поиск и привлечение потенциальных клиентов",
+        duty2: "Первичные консультации и квалификация запросов",
+        duty3: "Организация встреч с экспертами компании",
+        duty4: "Ведение клиентской базы в CRM-системе",
+        duty5: "Развитие сети контактов в вашем регионе",
+        clients_title: "КАКИЕ КЛИЕНТЫ НАС ИНТЕРЕСУЮТ",
+        client1: "Предприниматели",
+        client2: "Владельцы бизнеса",
+        client3: "Инвесторы",
+        client4: "IT / E-commerce специалисты",
+        client5: "Логистика / Export-Import",
+        client6: "Recruitment компании",
+        format_title: "ФОРМАТ РАБОТЫ",
+        format1: "Полностью удалённо — из любой точки мира",
+        format2: "Свободный график — вы управляете своим временем",
+        format3: "Партнёрская модель — доход зависит от результатов",
+        format4: "Полное обучение и поддержка экспертов",
+        format5: "Все инструменты: CRM, материалы, скрипты",
+        rewards_title: "ВОЗНАГРАЖДЕНИЕ",
+        reward_commission: "Комиссия с успешных кейсов:",
+        reward_monthly: "Потенциальный ежемесячный доход:",
+        reward_disclaimer: "* Доход не гарантирован и зависит от вашей активности, квалификации и результатов работы.",
+        international_title: "МЕЖДУНАРОДНЫЕ ВОЗМОЖНОСТИ",
+        country_usa: "США",
+        country_usa_desc: "Визы B1/B2, H/L/O, EB-1–EB-5, Green Card, натурализация",
+        country_canada: "Канада",
+        country_canada_desc: "Express Entry, PNP, Start-Up Visa, work permits, PR",
+        country_uk: "Великобритания",
+        country_uk_desc: "Skilled Worker, Innovator, Global Talent, ancestry visas",
+        country_eu: "Страны ЕС",
+        country_eu_desc: "Schengen, EU Blue Card, национальные визы, ВНЖ/ПМЖ",
+        family_title: "Для членов семьи",
+        family_desc: "Мы также помогаем с релокацией и документами для супругов и детей наших клиентов.",
+        benefits_title: "ДОПОЛНИТЕЛЬНЫЕ ЛЬГОТЫ И ПОДДЕРЖКА",
+        benefit1: "Бесплатное обучение продуктам и процедурам",
+        benefit2: "Доступ к базе знаний и шаблонам документов",
+        benefit3: "Персональный ментор из команды экспертов",
+        benefit4: "Участие в международных вебинарах и конференциях",
+        benefit5: "Бонусы за рефералов и долгосрочное сотрудничество",
+        provides_title: "ЧТО ПРЕДОСТАВЛЯЕТ КОМПАНИЯ",
+        provide1: "CRM и инструменты",
+        provide2: "Маркетинговые материалы",
+        provide3: "Юридическая поддержка",
+        provide4: "24/7 поддержка команды",
+        requirements_title: "ТРЕБОВАНИЯ",
+        req1: "Опыт в продажах, рекрутинге или консалтинге (желательно)",
+        req2: "Наличие деловых контактов — преимущество",
+        req3: "Английский язык — базовый уровень и выше",
+        req4: "Готовность учиться и развиваться в международной среде",
+        req5: "Ответственность, коммуникабельность, нацеленность на результат",
+        important_title: "⚠️ ВАЖНО",
+        important_text: "Данная вакансия не является официальным трудоустройством в штат компании. Это партнёрское сотрудничество на основе агентского договора. Вы действуете как независимый представитель. Все финансовые обязательства и комиссии регулируются отдельным соглашением. Перед началом работы мы проводим полное обучение и предоставляем все необходимые материалы.",
+        video_title: "🎬 Видеогайд / Video Guide",
+        video_fallback: "Ваш браузер не поддерживает видео. Смотреть онлайн",
+        video_link: "🔗 Открыть в новом окне (SendVid)",
+        start_title: "КАК НАЧАТЬ",
+        step1_title: "Заполните анкету ниже",
+        step1_desc: "Укажите ваши контакты, опыт и интересы",
+        step2_title: "Получите ответ в течение 24 часов",
+        step2_desc: "Наш менеджер свяжется с вами в WhatsApp",
+        step3_title: "Пройдите короткое ознакомительное интервью",
+        step3_desc: "Обсудим детали сотрудничества и ответим на вопросы",
+        step4_title: "Начните обучение и получите доступ к материалам",
+        step4_desc: "Стартуйте с первым клиентом при поддержке наставника",
+        contacts_title: "КОНТАКТЫ",
+        contacts_desc: "Напишите нам напрямую в WhatsApp:",
+        form_title: "АНКЕТА КАНДИДАТА",
+        field_fullname: "ФИО *",
+        field_country: "Страна проживания *",
+        field_city: "Город *",
+        field_age: "Возраст *",
+        field_phone: "Контактный телефон / WhatsApp *",
+        field_email: "E-mail *",
+        field_activity: "Чем вы занимаетесь сейчас? *",
+        field_business: "Если есть деловые контакты — кратко опишите",
+        field_countries: "В каких странах есть деловые контакты?",
+        field_why: "Почему интересно международное направление?",
+        field_additional: "Дополнительная информация",
+        label_experience: "Опыт работы (отметьте подходящее)",
+        exp_sales: "Продажи",
+        exp_recruitment: "Recruitment/Workforce",
+        exp_immigration: "Иммиграция/Relocation",
+        exp_realestate: "Недвижимость",
+        exp_intl: "Международный бизнес",
+        exp_consulting: "Консалтинг",
+        exp_b2b: "B2B переговоры",
+        exp_other: "Другое",
+        label_clients: "Категории клиентов, с которыми вы работали",
+        client_entrepreneurs: "Предприниматели",
+        client_owners: "Владельцы бизнеса",
+        client_investors: "Инвесторы",
+        client_it: "IT/E-commerce",
+        client_recruitment: "Recruitment компании",
+        client_logistics: "Логистика/Export-Import",
+        client_other: "Другое",
+        radio_contacts: "Есть ли у вас активные деловые контакты?",
+        radio_remote: "Опыт удалённой работы?",
+        radio_english: "Уровень английского",
+        radio_time: "Сколько времени готовы уделять в неделю?",
+        radio_relocation: "Интерес к relocation программам для себя?",
+        yes: "Да",
+        no: "Нет",
+        maybe: "Возможно в будущем",
+        eng_basic: "Базовый",
+        eng_inter: "Средний",
+        eng_conv: "Разговорный",
+        eng_fluent: "Свободный",
+        time_10: "До 10 ч",
+        time_20: "10–20 ч",
+        time_40: "20–40 ч",
+        time_full: "Полная занятость",
+        btn_save: "Сохранить",
+        btn_print: "Печать в PDF",
+        btn_clear: "Очистить",
+        btn_whatsapp: "Отправить на WhatsApp",
+        toast_saved: "Данные сохранены",
+        toast_cleared: "Форма очищена",
+        confirm_clear: "Вы уверены? Все данные формы будут удалены.",
+        copyright: "© 2026 IG Workforce & Immigration Group. All rights reserved."
+      },
+      en: {
+        logo_sub: "Workforce & Immigration Group",
+        ticker_text: "⚖ COMPREHENSIVE SERVICES FOR THIRD-COUNTRY NATIONALS — European Union • United States • Canada | Immigration: Schengen & National Visas (C/D), EU Blue Card, work & study residence permits, family reunification, permanent residence and citizenship pathways, asylum and humanitarian options | USA: B1/B2, F/J/H/L/O/E/K, AOS, EB-1–EB-5, DV, Green Card, naturalization, TPS, parole, U/T | Canada: visitor, study & work permits (LMIA / exempt), Express Entry, PNP, Start-Up Visa, Atlantic Program, PR and citizenship | Corporate & Finance: company setup (LLC/GmbH/Inc.), licensing, tax planning, AML/KYC, banking support, investments, asset protection | Professional licensing roadmaps, translations & legalization | Intensive language programs (12–20 weeks) | Ask your case-specific questions in Live Chat.",
+        hero_title: "COORDINATOR / REGIONAL REPRESENTATIVE",
+        hero_subtitle: "IG Workforce & Immigration Group invites you to collaborate",
+        hero_cta: "Fill Application Form",
+        about_title: "ABOUT THE COMPANY & SERVICE AREAS",
+        about_desc: "IG Workforce & Immigration Group is an international company providing comprehensive solutions in immigration, relocation, and business support. We serve clients from over 50 countries.",
+        about_item1: "Business immigration & company registration in USA, UK, Canada, EU",
+        about_item2: "Relocation for professionals and their families",
+        about_item3: "Workforce & Recruitment — international talent acquisition",
+        about_item4: "Support for entrepreneurs and investors",
+        about_item5: "International business consulting & support",
+        duties_title: "YOUR RESPONSIBILITIES",
+        duty1: "Source and attract potential clients",
+        duty2: "Initial consultations and lead qualification",
+        duty3: "Coordinate meetings with company experts",
+        duty4: "Maintain client database in CRM system",
+        duty5: "Develop your regional contact network",
+        clients_title: "TARGET CLIENT PROFILES",
+        client1: "Entrepreneurs",
+        client2: "Business Owners",
+        client3: "Investors",
+        client4: "IT / E-commerce Professionals",
+        client5: "Logistics / Export-Import",
+        client6: "Recruitment Agencies",
+        format_title: "WORK FORMAT",
+        format1: "Fully remote — work from anywhere in the world",
+        format2: "Flexible schedule — you manage your time",
+        format3: "Partnership model — income based on results",
+        format4: "Full training and expert support",
+        format5: "All tools provided: CRM, materials, scripts",
+        rewards_title: "COMPENSATION",
+        reward_commission: "Commission per successful case:",
+        reward_monthly: "Potential monthly income:",
+        reward_disclaimer: "* Income is not guaranteed and depends on your activity, qualifications, and performance.",
+        international_title: "INTERNATIONAL OPPORTUNITIES",
+        country_usa: "USA",
+        country_usa_desc: "Visas B1/B2, H/L/O, EB-1–EB-5, Green Card, naturalization",
+        country_canada: "Canada",
+        country_canada_desc: "Express Entry, PNP, Start-Up Visa, work permits, PR",
+        country_uk: "United Kingdom",
+        country_uk_desc: "Skilled Worker, Innovator, Global Talent, ancestry visas",
+        country_eu: "EU Countries",
+        country_eu_desc: "Schengen, EU Blue Card, national visas, residence permits",
+        family_title: "For Family Members",
+        family_desc: "We also assist with relocation and documentation for spouses and children of our clients.",
+        benefits_title: "ADDITIONAL BENEFITS & SUPPORT",
+        benefit1: "Free training on products and procedures",
+        benefit2: "Access to knowledge base and document templates",
+        benefit3: "Personal mentor from our expert team",
+        benefit4: "Participation in international webinars and conferences",
+        benefit5: "Referral bonuses and long-term collaboration rewards",
+        provides_title: "WHAT WE PROVIDE",
+        provide1: "CRM and tools",
+        provide2: "Marketing materials",
+        provide3: "Legal support",
+        provide4: "24/7 team support",
+        requirements_title: "REQUIREMENTS",
+        req1: "Experience in sales, recruitment, or consulting (preferred)",
+        req2: "Existing business contacts — an advantage",
+        req3: "English language — basic level or higher",
+        req4: "Willingness to learn and grow in an international environment",
+        req5: "Responsibility, communication skills, results-driven mindset",
+        important_title: "⚠️ IMPORTANT",
+        important_text: "This position is not formal employment with the company. This is a partnership collaboration based on an agency agreement. You act as an independent representative. All financial obligations and commissions are governed by a separate agreement. Before starting, we provide comprehensive training and all necessary materials.",
+        video_title: "🎬 Video Guide",
+        video_fallback: "Your browser does not support video. Watch online",
+        video_link: "🔗 Open in new window (SendVid)",
+        start_title: "HOW TO GET STARTED",
+        step1_title: "Complete the application form below",
+        step1_desc: "Provide your contacts, experience, and interests",
+        step2_title: "Receive a response within 24 hours",
+        step2_desc: "Our manager will contact you via WhatsApp",
+        step3_title: "Complete a brief introductory interview",
+        step3_desc: "Discuss collaboration details and ask questions",
+        step4_title: "Begin training and access materials",
+        step4_desc: "Start with your first client supported by a mentor",
+        contacts_title: "CONTACTS",
+        contacts_desc: "Message us directly on WhatsApp:",
+        form_title: "CANDIDATE APPLICATION FORM",
+        field_fullname: "Full Name *",
+        field_country: "Country of Residence *",
+        field_city: "City *",
+        field_age: "Age *",
+        field_phone: "Contact Phone / WhatsApp *",
+        field_email: "Email *",
+        field_activity: "What are you currently doing? *",
+        field_business: "If you have business contacts — briefly describe",
+        field_countries: "In which countries do you have business contacts?",
+        field_why: "Why are you interested in the international direction?",
+        field_additional: "Additional Information",
+        label_experience: "Work Experience (select applicable)",
+        exp_sales: "Sales",
+        exp_recruitment: "Recruitment/Workforce",
+        exp_immigration: "Immigration/Relocation",
+        exp_realestate: "Real Estate",
+        exp_intl: "International Business",
+        exp_consulting: "Consulting",
+        exp_b2b: "B2B Negotiations",
+        exp_other: "Other",
+        label_clients: "Client Categories You've Worked With",
+        client_entrepreneurs: "Entrepreneurs",
+        client_owners: "Business Owners",
+        client_investors: "Investors",
+        client_it: "IT/E-commerce",
+        client_recruitment: "Recruitment Agencies",
+        client_logistics: "Logistics/Export-Import",
+        client_other: "Other",
+        radio_contacts: "Do you have active business contacts?",
+        radio_remote: "Remote work experience?",
+        radio_english: "English proficiency level",
+        radio_time: "How many hours per week can you commit?",
+        radio_relocation: "Interest in relocation programs for yourself?",
+        yes: "Yes",
+        no: "No",
+        maybe: "Maybe in the future",
+        eng_basic: "Basic",
+        eng_inter: "Intermediate",
+        eng_conv: "Conversational",
+        eng_fluent: "Fluent",
+        time_10: "Up to 10 hrs",
+        time_20: "10–20 hrs",
+        time_40: "20–40 hrs",
+        time_full: "Full-time",
+        btn_save: "Save",
+        btn_print: "Print to PDF",
+        btn_clear: "Clear",
+        btn_whatsapp: "Send to WhatsApp",
+        toast_saved: "Data saved",
+        toast_cleared: "Form cleared",
+        confirm_clear: "Are you sure? All form data will be deleted.",
+        copyright: "© 2026 IG Workforce & Immigration Group. All rights reserved."
+      },
+      ua: {
+        logo_sub: "Workforce & Immigration Group",
+        ticker_text: "⚖ КОМПЛЕКСНІ ПОСЛУГИ ДЛЯ ГРОМАДЯН ТРЕТІХ КРАЇН — Європейський Союз • США • Канада | Імміграція: Шенген та національні візи (C/D), EU Blue Card, робочі та навчальні посвідки на проживання, возз'єднання сімей, ПМП та громадянство, притулок та гуманітарні програми | США: B1/B2, F/J/H/L/O/E/K, AOS, EB-1–EB-5, DV, Green Card, натуралізація, TPS, parole, U/T | Канада: гостьові, навчальні та робочі візи (LMIA / exempt), Express Entry, PNP, Start-Up Visa, Atlantic Program, ПМП та громадянство | Корпоративні послуги: реєстрація компаній (LLC/GmbH/Inc.), ліцензування, податкове планування, AML/KYC, банківський супровід, інвестиції, захист активів | Професійне ліцензування, переклади та легалізація | Інтенсивні мовні програми (12–20 тижнів) | Задавайте питання щодо вашого кейсу в чаті.",
+        hero_title: "КООРДИНАТОР / РЕГІОНАЛЬНИЙ ПРЕДСТАВНИК",
+        hero_subtitle: "IG Workforce & Immigration Group запрошує до співпраці",
+        hero_cta: "Заповнити анкету",
+        about_title: "ПРО КОМПАНІЮ ТА НАПРЯМИ ДІЯЛЬНОСТІ",
+        about_desc: "IG Workforce & Immigration Group — міжнародна компанія, що надає комплексні рішення у сфері імміграції, релокації та бізнес-супроводу. Ми працюємо з клієнтами з понад 50 країн.",
+        about_item1: "Бізнес-імміграція та реєстрація компаній у США, Великобританії, Канаді, ЄС",
+        about_item2: "Релокація фахівців та їхніх сімей",
+        about_item3: "Workforce & Recruitment — підбір міжнародного персоналу",
+        about_item4: "Супровід підприємців та інвесторів",
+        about_item5: "Міжнародний бізнес-консалтинг та супровід",
+        duties_title: "ЩО ПОТРІБНО РОБИТИ",
+        duty1: "Пошук та залучення потенційних клієнтів",
+        duty2: "Первинні консультації та кваліфікація запитів",
+        duty3: "Організація зустрічей з експертами компанії",
+        duty4: "Ведення клієнтської бази в CRM-системі",
+        duty5: "Розвиток мережі контактів у вашому регіоні",
+        clients_title: "ЯКІ КЛІЄНТИ НАС ЦІКАВЛЯТЬ",
+        client1: "Підприємці",
+        client2: "Власники бізнесу",
+        client3: "Інвестори",
+        client4: "IT / E-commerce фахівці",
+        client5: "Логістика / Export-Import",
+        client6: "Recruitment компанії",
+        format_title: "ФОРМАТ РОБОТИ",
+        format1: "Повністю віддалено — з будь-якої точки світу",
+        format2: "Вільний графік — ви керуєте своїм часом",
+        format3: "Партнерська модель — дохід залежить від результатів",
+        format4: "Повне навчання та підтримка експертів",
+        format5: "Усі інструменти: CRM, матеріали, скрипти",
+        rewards_title: "ВИНАГОРОДА",
+        reward_commission: "Комісія з успішних кейсів:",
+        reward_monthly: "Потенційний щомісячний дохід:",
+        reward_disclaimer: "* Дохід не гарантований і залежить від вашої активності, кваліфікації та результатів роботи.",
+        international_title: "МІЖНАРОДНІ МОЖЛИВОСТІ",
+        country_usa: "США",
+        country_usa_desc: "Візи B1/B2, H/L/O, EB-1–EB-5, Green Card, натуралізація",
+        country_canada: "Канада",
+        country_canada_desc: "Express Entry, PNP, Start-Up Visa, work permits, ПМП",
+        country_uk: "Великобританія",
+        country_uk_desc: "Skilled Worker, Innovator, Global Talent, ancestry visas",
+        country_eu: "Країни ЄС",
+        country_eu_desc: "Schengen, EU Blue Card, національні візи, ВНЖ/ПМП",
+        family_title: "Для членів сім'ї",
+        family_desc: "Ми також допомагаємо з релокацією та документами для подружжя та дітей наших клієнтів.",
+        benefits_title: "ДОДАТКОВІ ПЕРЕВАГИ ТА ПІДТРИМКА",
+        benefit1: "Безкоштовне навчання продуктам та процедурам",
+        benefit2: "Доступ до бази знань та шаблонів документів",
+        benefit3: "Персональний ментор з команди експертів",
+        benefit4: "Участь у міжнародних вебінарах та конференціях",
+        benefit5: "Бонуси за рефералів та довгострокову співпрацю",
+        provides_title: "ЩО НАДАЄ КОМПАНІЯ",
+        provide1: "CRM та інструменти",
+        provide2: "Маркетингові матеріали",
+        provide3: "Юридична підтримка",
+        provide4: "Підтримка команди 24/7",
+        requirements_title: "ВИМОГИ",
+        req1: "Досвід у продажах, рекрутингу чи консалтингу (бажано)",
+        req2: "Наявність ділових контактів — перевага",
+        req3: "Англійська мова — базовий рівень та вище",
+        req4: "Готовність вчитися та розвиватися в міжнародному середовищі",
+        req5: "Відповідальність, комунікабельність, орієнтація на результат",
+        important_title: "⚠️ ВАЖЛИВО",
+        important_text: "Ця вакансія не є офіційним працевлаштуванням до штату компанії. Це партнерська співпраця на основі агентського договору. Ви дієте як незалежний представник. Усі фінансові зобов'язання та комісії регулюються окремою угодою. Перед початком роботи ми проводимо повне навчання та надаємо всі необхідні матеріали.",
+        video_title: "🎬 Відеогід / Video Guide",
+        video_fallback: "Ваш браузер не підтримує відео. Дивитися онлайн",
+        video_link: "🔗 Відкрити в новому вікні (SendVid)",
+        start_title: "ЯК ПОЧАТИ",
+        step1_title: "Заповніть анкету нижче",
+        step1_desc: "Вкажіть ваші контакти, досвід та інтереси",
+        step2_title: "Отримайте відповідь протягом 24 годин",
+        step2_desc: "Наш менеджер зв'яжеться з вами у WhatsApp",
+        step3_title: "Пройдіть коротке ознайомче інтерв'ю",
+        step3_desc: "Обговоримо деталі співпраці та відповімо на запитання",
+        step4_title: "Розпочніть навчання та отримайте доступ до матеріалів",
+        step4_desc: "Стартуйте з першим клієнтом за підтримки наставника",
+        contacts_title: "КОНТАКТИ",
+        contacts_desc: "Напишіть нам напряму у WhatsApp:",
+        form_title: "АНКЕТА КАНДИДАТА",
+        field_fullname: "ПІБ *",
+        field_country: "Країна проживання *",
+        field_city: "Місто *",
+        field_age: "Вік *",
+        field_phone: "Контактний телефон / WhatsApp *",
+        field_email: "E-mail *",
+        field_activity: "Чим ви займаєтесь зараз? *",
+        field_business: "Якщо є ділові контакти — коротко опишіть",
+        field_countries: "В яких країнах є ділові контакти?",
+        field_why: "Чому цікавий міжнародний напрям?",
+        field_additional: "Додаткова інформація",
+        label_experience: "Досвід роботи (відмітьте підходяще)",
+        exp_sales: "Продажі",
+        exp_recruitment: "Recruitment/Workforce",
+        exp_immigration: "Імміграція/Релокація",
+        exp_realestate: "Нерухомість",
+        exp_intl: "Міжнародний бізнес",
+        exp_consulting: "Консалтинг",
+        exp_b2b: "B2B переговори",
+        exp_other: "Інше",
+        label_clients: "Категорії клієнтів, з якими ви працювали",
+        client_entrepreneurs: "Підприємці",
+        client_owners: "Власники бізнесу",
+        client_investors: "Інвестори",
+        client_it: "IT/E-commerce",
+        client_recruitment: "Recruitment компанії",
+        client_logistics: "Логістика/Export-Import",
+        client_other: "Інше",
+        radio_contacts: "Чи є у вас активні ділові контакти?",
+        radio_remote: "Досвід віддаленої роботи?",
+        radio_english: "Рівень англійської",
+        radio_time: "Скільки часу готові приділяти на тиждень?",
+        radio_relocation: "Цікавить relocation програми для себе?",
+        yes: "Так",
+        no: "Ні",
+        maybe: "Можливо в майбутньому",
+        eng_basic: "Базовий",
+        eng_inter: "Середній",
+        eng_conv: "Розмовний",
+        eng_fluent: "Вільний",
+        time_10: "До 10 год",
+        time_20: "10–20 год",
+        time_40: "20–40 год",
+        time_full: "Повна зайнятість",
+        btn_save: "Зберегти",
+        btn_print: "Друк у PDF",
+        btn_clear: "Очистити",
+        btn_whatsapp: "Надіслати у WhatsApp",
+        toast_saved: "Дані збережено",
+        toast_cleared: "Форму очищено",
+        confirm_clear: "Ви впевнені? Усі дані форми будуть видалені.",
+        copyright: "© 2026 IG Workforce & Immigration Group. Всі права захищені."
+      }
+    };
+
+    // ===== LANGUAGE SWITCHING =====
+    let currentLang = 'ru';
+    
+    function setLanguage(lang) {
+      currentLang = lang;
+      
+      // Update active button
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lang === lang);
+      });
+      
+      // Update all translatable elements
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.dataset.i18n;
+        if (translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        }
+      });
+      
+      // Update placeholders
+      const placeholders = {
+        'fullname': {ru: 'Иван Иванов', en: 'John Doe', ua: 'Іван Іваненко'},
+        'country': {ru: 'Украина', en: 'Ukraine', ua: 'Україна'},
+        'city': {ru: 'Киев', en: 'Kyiv', ua: 'Київ'},
+        'phone': {ru: '+380 XX XXX XX XX', en: '+1 XXX XXX XXXX', ua: '+380 XX XXX XX XX'},
+        'email': {ru: 'name@example.com', en: 'name@example.com', ua: 'name@example.com'},
+        'current_activity': {ru: 'Опишите вашу текущую деятельность...', en: 'Describe your current activity...', ua: 'Опишіть вашу поточну діяльність...'},
+        'business_contacts': {ru: 'Например: владельцы малого бизнеса в сфере логистики...', en: 'e.g., small business owners in logistics...', ua: 'Наприклад: власники малого бізнесу у сфері логістики...'},
+        'contact_countries': {ru: 'США, Польша, ОАЭ', en: 'USA, Poland, UAE', ua: 'США, Польща, ОАЕ'},
+        'why_international': {ru: 'Ваш мотив...', en: 'Your motivation...', ua: 'Ваш мотив...'},
+        'additional_info': {ru: 'Всё, что считаете важным...', en: 'Anything else you consider important...', ua: 'Все, що вважаєте важливим...'}
+      };
+      
+      Object.entries(placeholders).forEach(([id, texts]) => {
+        const el = document.getElementById(id);
+        if (el && texts[lang]) {
+          el.placeholder = texts[lang];
+        }
+      });
+      
+      // Update document lang attribute
+      document.documentElement.lang = lang;
+      
+      // Save preference
+      localStorage.setItem('ig_lang', lang);
+    }
+    
+    // Initialize language
+    document.addEventListener('DOMContentLoaded', () => {
+      const savedLang = localStorage.getItem('ig_lang') || 'ru';
+      setLanguage(savedLang);
+      
+      // Language switcher events
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          setLanguage(btn.dataset.lang);
+        });
+      });
+      
+      // Scroll animations
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.1 });
+      
+      document.querySelectorAll('.section').forEach(section => {
+        observer.observe(section);
+      });
+      
+      // Load saved form data
+      loadFormData();
+      
+      // Button handlers
+      document.getElementById('btn-save').addEventListener('click', saveFormData);
+      document.getElementById('btn-print').addEventListener('click', () => window.print());
+      document.getElementById('btn-clear').addEventListener('click', clearForm);
+      document.getElementById('btn-whatsapp').addEventListener('click', sendToWhatsApp);
+      
+      // Smooth scroll for CTA
+      document.querySelector('.hero-cta')?.addEventListener('click', (e) => {
+        e.preventDefault();
+        document.getElementById('application-form').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+    
+    // ===== FORM FUNCTIONS =====
+    function saveFormData() {
+      const form = document.getElementById('candidate-form');
+      const data = {};
+      
+      // Text inputs
+      ['fullname', 'country', 'city', 'age', 'phone', 'email', 'current_activity', 
+       'business_contacts', 'contact_countries', 'why_international', 'additional_info',
+       'experience_other', 'client_other'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) data[id] = el.value;
+      });
+      
+      // Checkboxes
+      ['experience', 'client_type'].forEach(name => {
+        data[name] = Array.from(document.querySelectorAll(`input[name="${name}"]:checked`)).map(cb => cb.value);
+      });
+      
+      // Radio buttons
+      ['has_contacts', 'remote_experience', 'english_level', 'time_commitment', 'relocation_interest'].forEach(name => {
+        const selected = document.querySelector(`input[name="${name}"]:checked`);
+        if (selected) data[name] = selected.value;
+      });
+      
+      localStorage.setItem('ig_candidate_form', JSON.stringify(data));
+      showToast(translations[currentLang].toast_saved);
+    }
+    
+    function loadFormData() {
+      const saved = localStorage.getItem('ig_candidate_form');
+      if (!saved) return;
+      
+      try {
+        const data = JSON.parse(saved);
+        
+        // Text inputs
+        Object.entries(data).forEach(([key, value]) => {
+          const el = document.getElementById(key);
+          if (el && ['fullname', 'country', 'city', 'age', 'phone', 'email', 
+                     'current_activity', 'business_contacts', 'contact_countries', 
+                     'why_international', 'additional_info', 'experience_other', 'client_other'].includes(key)) {
+            el.value = value;
+          }
+        });
+        
+        // Checkboxes
+        ['experience', 'client_type'].forEach(name => {
+          if (data[name] && Array.isArray(data[name])) {
+            data[name].forEach(val => {
+              const cb = document.querySelector(`input[name="${name}"][value="${val}"]`);
+              if (cb) cb.checked = true;
+            });
+          }
+        });
+        
+        // Radio buttons
+        ['has_contacts', 'remote_experience', 'english_level', 'time_commitment', 'relocation_interest'].forEach(name => {
+          if (data[name]) {
+            const radio = document.querySelector(`input[name="${name}"][value="${data[name]}"]`);
+            if (radio) radio.checked = true;
+          }
+        });
+      } catch (e) {
+        console.error('Error loading form data:', e);
+      }
+    }
+    
+    function clearForm() {
+      if (!confirm(translations[currentLang].confirm_clear)) return;
+      
+      document.getElementById('candidate-form').reset();
+      localStorage.removeItem('ig_candidate_form');
+      showToast(translations[currentLang].toast_cleared);
+    }
+    
+    function sendToWhatsApp() {
+      const form = document.getElementById('candidate-form');
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+      
+      const t = translations[currentLang];
+      let message = `*${t.hero_title}*\n\n`;
+      
+      // Personal info
+      message += `👤 ${t.field_fullname.replace(' *', '')}: ${document.getElementById('fullname').value}\n`;
+      message += `🌍 ${t.field_country.replace(' *', '')}: ${document.getElementById('country').value}\n`;
+      message += `🏙 ${t.field_city.replace(' *', '')}: ${document.getElementById('city').value}\n`;
+      message += `🎂 ${t.field_age.replace(' *', '')}: ${document.getElementById('age').value}\n`;
+      message += `📱 ${t.field_phone.replace(' *', '')}: ${document.getElementById('phone').value}\n`;
+      message += `✉️ ${t.field_email.replace(' *', '')}: ${document.getElementById('email').value}\n\n`;
+      
+      // Activity
+      message += `💼 ${t.field_activity.replace(' *', '')}:\n${document.getElementById('current_activity').value}\n\n`;
+      
+      // Business contacts
+      const biz = document.getElementById('business_contacts').value;
+      if (biz) message += `🤝 ${t.field_business}:\n${biz}\n\n`;
+      
+      // Countries
+      const countries = document.getElementById('contact_countries').value;
+      if (countries) message += `🌐 ${t.field_countries}: ${countries}\n\n`;
+      
+      // Why international
+      const why = document.getElementById('why_international').value;
+      if (why) message += `🎯 ${t.field_why}: ${why}\n\n`;
+      
+      // Experience
+      const exp = Array.from(document.querySelectorAll('input[name="experience"]:checked')).map(cb => cb.value).join(', ');
+      if (exp) message += `🔧 ${t.label_experience}: ${exp}\n`;
+      const expOther = document.getElementById('experience_other').value;
+      if (expOther) message += `   └─ ${expOther}\n`;
+      message += `\n`;
+      
+      // Client types
+      const clients = Array.from(document.querySelectorAll('input[name="client_type"]:checked')).map(cb => cb.value).join(', ');
+      if (clients) message += `👥 ${t.label_clients}: ${clients}\n`;
+      const clientOther = document.getElementById('client_other').value;
+      if (clientOther) message += `   └─ ${clientOther}\n`;
+      message += `\n`;
+      
+      // Radio answers
+      const getRadio = (name) => document.querySelector(`input[name="${name}"]:checked`)?.value || '-';
+      message += `✅ ${t.radio_contacts}: ${getRadio('has_contacts')}\n`;
+      message += `🏠 ${t.radio_remote}: ${getRadio('remote_experience')}\n`;
+      message += `🇬🇧 ${t.radio_english}: ${getRadio('english_level')}\n`;
+      message += `⏰ ${t.radio_time}: ${getRadio('time_commitment')}\n`;
+      message += `✈️ ${t.radio_relocation}: ${getRadio('relocation_interest')}\n\n`;
+      
+      // Additional info
+      const additional = document.getElementById('additional_info').value;
+      if (additional) message += `📝 ${t.field_additional}:\n${additional}\n`;
+      
+      message += `\n_Отправлено через лендинг IG Workforce & Immigration Group_`;
+      
+      const encoded = encodeURIComponent(message);
+      const ukNumber = '447886562604';
+      window.open(`https://wa.me/${ukNumber}?text=${encoded}`, '_blank');
+    }
+    
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.querySelector('span').textContent = message;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 3000);
+    }
+  </script>
+</body>
+</html>
+```
